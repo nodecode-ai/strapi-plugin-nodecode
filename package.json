@@ -1,0 +1,88 @@
+{
+  "name": "strapi-plugin-nodecode",
+  "version": "0.1.0",
+  "description": "Zero-data-retention AI content drafting, SEO metadata, and security auditing for Strapi 5.",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v5",
+    "ai",
+    "security",
+    "seo",
+    "zero-data-retention",
+    "nodecode",
+    "cyber-v1",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Foresight Labs",
+    "email": "hi@nodecode.ai",
+    "url": "https://nodecode.ai/"
+  },
+  "homepage": "https://nodecode.ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodecode-ai/strapi-plugin-nodecode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nodecode-ai/strapi-plugin-nodecode/issues"
+  },
+  "strapi": {
+    "name": "nodecode",
+    "displayName": "Nodecode Cyber AI",
+    "description": "Zero-data-retention AI content drafting, SEO metadata, and security auditing for Strapi 5.",
+    "kind": "plugin"
+  },
+  "exports": {
+    "./strapi-admin": {
+      "source": "./admin/src/index.ts",
+      "import": "./dist/admin/index.mjs",
+      "require": "./dist/admin/index.js",
+      "default": "./dist/admin/index.js"
+    },
+    "./strapi-server": {
+      "source": "./server/src/index.ts",
+      "import": "./dist/server/index.mjs",
+      "require": "./dist/server/index.js",
+      "default": "./dist/server/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "strapi-plugin build",
+    "verify": "strapi-plugin verify",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@strapi/design-system": "^2.0.0",
+    "@strapi/icons": "^2.0.0",
+    "@strapi/strapi": "^5.0.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "react-router-dom": "^6.0.0"
+  },
+  "devDependencies": {
+    "@strapi/design-system": "^2.0.0",
+    "@strapi/icons": "^2.0.0",
+    "@strapi/sdk-plugin": "^6.0.0",
+    "@strapi/strapi": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "typescript": "^5.7.0"
+  }
+}

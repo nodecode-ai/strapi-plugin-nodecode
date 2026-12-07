@@ -1,0 +1,16 @@
+{
+  "plugin.name": "Nodecode Cyber AI",
+  "plugin.description": "Zero-data-retention AI content drafting, SEO metadata, and security auditing for Strapi 5.",
+  "menu.label": "Nodecode AI",
+  "settings.section": "Nodecode Cyber AI",
+  "settings.general": "Configuration",
+  "panel.title": "Nodecode Cyber AI",
+  "panel.run": "Run action",
+  "panel.copy": "Copy result",
+  "panel.copied": "Copied",
+  "action.security_audit": "Security & PII Audit",
+  "action.seo_meta": "SEO Title & Meta",
+  "action.summarize": "Summarize Entry",
+  "action.rewrite": "Tighten Copy",
+  "action.custom": "Custom Prompt"
+}
